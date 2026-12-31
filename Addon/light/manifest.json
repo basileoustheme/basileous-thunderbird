@@ -1,0 +1,62 @@
+{
+  "manifest_version": 2,
+  "name": "Basileous Light",
+  "version": "1.0",
+  "description": "Basileous Light — stained cream with oxblood selection and a blood-red accent. Sharp, angular, no nonsense.",
+  "author": "Basileous",
+  "homepage_url": "https://basileous.com",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "basileous-light-thunderbird@basileous.com",
+      "strict_min_version": "115.0"
+    }
+  },
+  "icons": {
+    "32": "images/icon-32.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "theme": {
+    "colors": {
+      "button_background_active": "#f2d0d6",
+      "button_background_hover": "#efe7e8",
+      "frame": "#e5dbdc",
+      "frame_inactive": "#efe7e8",
+      "icons": "#3d3133",
+      "icons_attention": "#d6234a",
+      "popup": "#f8f3f3",
+      "popup_border": "#e5dbdc",
+      "popup_highlight": "#f2d0d6",
+      "popup_highlight_text": "#1c1415",
+      "popup_text": "#1c1415",
+      "sidebar": "#f8f3f3",
+      "sidebar_border": "#e5dbdc",
+      "sidebar_highlight": "#f2d0d6",
+      "sidebar_highlight_border": "#d6234a",
+      "sidebar_highlight_text": "#1c1415",
+      "sidebar_text": "#1c1415",
+      "tab_background_separator": "#e5dbdc",
+      "tab_background_text": "#3d3133",
+      "tab_line": "#d6234a",
+      "tab_loading": "#d6234a",
+      "tab_selected": "#f8f3f3",
+      "tab_text": "#1c1415",
+      "toolbar": "#f8f3f3",
+      "toolbar_bottom_separator": "#e5dbdc",
+      "toolbar_field": "#fffbfb",
+      "toolbar_field_border": "#e5dbdc",
+      "toolbar_field_border_focus": "#d6234a",
+      "toolbar_field_focus": "#fffbfb",
+      "toolbar_field_highlight": "#f2d0d6",
+      "toolbar_field_highlight_text": "#1c1415",
+      "toolbar_field_text": "#1c1415",
+      "toolbar_field_text_focus": "#1c1415",
+      "toolbar_text": "#1c1415",
+      "toolbar_top_separator": "#e5dbdc",
+      "toolbar_vertical_separator": "#e5dbdc"
+    },
+    "properties": {
+      "color_scheme": "light"
+    }
+  }
+}
